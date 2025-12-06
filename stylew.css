@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Vend+Sans:ital,wght@0,300..700;1,300..700&display=swap');
+
+body {
+    font-family: "Bebas Neue", sans-serif;
+  
+    background-color: goldenrod;
+    color:blue;
+}
+
+ul.my-nav-list {
+    display: flex;
+    gap: 30px;
+}
+
+
+a.my-nav-links {
+    color: chocolate;
+    text-decoration: none;
+    font-size: 50px;
+
+}
+
+.my-nav-container{
+    background-color:white;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 20px;
+}
+
+.banner-container{
+    background-image: url(./or.jpeg);
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 50px;
+  color:yellow;
+}
+
+.container {
+  display: flex;
+  padding: 80px;
+  gap: 100px;
+}
+.myImage {
+  width: 500px;
+  height: auto;
+}
+.form-container {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  margin: 0px auto;
+}
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+}
+.footers {
+  display: flex;
+  flex-direction: column;
+  width:50% ;
+  margin:0px auto;
+}

@@ -1,0 +1,19 @@
+body {
+  background-color: black;
+}
+.parent-div {
+  width: 500px;
+  height: 200px;
+  background: red;
+  position: relative;
+}
+.child-div {
+  width: 100px;
+  height: 100px;
+  background: green;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+  position: absolute;
+}

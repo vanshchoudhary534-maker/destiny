@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<!-- saved from url=(0081)file:///C:/Users/ABC/AppData/Local/Temp/Rar$EXa5564.48424.rartemp/day3/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web</title>
+    <link rel="stylesheet" href="./Web_files/style.css">
+    <style>
+      /* yeh internal css ka hissa hai */
+      /* Order of exceution - sbse paas Inline > fir internal > fir external */
+      .myheading {
+        color: aqua;
+      }
+      table,
+      tr,
+      td,
+      th {
+        border: 2px solid black;
+        padding: 10px;
+      }
+      .second {
+        background-color: brown;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>My Web Page</h1>
+    <!-- INLINE AND BLOCK LEVEL ELEMENTS -->
+    <!-- bLOCK - suppose kro aapke paas zameen hai and uske kuch hi hisse mei ghr bana hai > baki ka hissa khali hai par, padosi ko woh hissa nhi milega uske liye usse apki zameen ke baahr kuch banaa hoga =>similarly block level elements ek baar likh diye then naya tag nayi line mei aaega for ex- div, p , h1 etc.-->
+    <h1>Hero</h1>
+    <h2>Zero</h2>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi ratione
+      velit dolore nulla, obcaecati repellat tempore necessitatibus? Architecto,
+      corporis sit.
+    </p>
+    <div>Box One</div>
+    <!-- Inline Elements - jitni jarurat hai utni space lo and baki padosiyon ko dedo. For ex- span tag -->
+    <span>This is me</span>
+    <span> My name is Sachin</span>
+    <span> My name is Sachin</span>
+    <!-- Use Case -->
+    <div class="mericlass">
+      This is an <span class="subclass">Inline</span> Lecture
+    </div>
+    <!-- CSS KO CODE MEI LAGANE KE 3 TARIKE HOTE HAI - 1} INLINE CSS 2} INTERNAL CSS 3} EXTERNAL CSS -->
+    <h1 class="myheading" style="color: red; background-color: blue; padding: 20px">
+      This is Groot Academy
+    </h1>
+    <!-- Table in HTML -->
+    <!-- tables are used with table tag -->
+    <!-- th - bolte hai table ki heading , tr - bolte hai table ki row , td - bolte hai tbale ke column ya data -->
+    <table>
+      <tbody><tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Contact</th>
+      </tr>
+      <tr>
+        <td>Shubham</td>
+        <td class="second">subh@gmail</td>
+        <td>4545454</td>
+      </tr>
+      <tr>
+        <td>Hari</td>
+        <td class="second">sbh@gmail</td>
+        <td>4545454</td>
+      </tr>
+      <tr>
+        <td>Lakhan</td>
+        <td class="second">s@gmail</td>
+        <td>4545454</td>
+      </tr>
+      <tr>
+        <td>Ganpat</td>
+        <td class="second">shh@gmail</td>
+        <td>4545454</td>
+      </tr>
+      <tr>
+        <td>Salman</td>
+        <td class="second">subh@gmail</td>
+        <td>4545454</td>
+      </tr>
+    </tbody></table>
+  
+
+</body></html>

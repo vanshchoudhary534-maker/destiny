@@ -1,0 +1,15 @@
+.mericlass {
+  color: brown;
+  font-size: 40px;
+  font-weight: bold;
+  font-family: cursive;
+  background: beige;
+  border: 2px solid black;
+  padding: 10px;
+}
+.subclass {
+  color: chartreuse;
+}
+.myheading {
+  color: aqua;
+}

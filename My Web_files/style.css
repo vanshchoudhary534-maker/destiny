@@ -1,0 +1,25 @@
+div {
+  width: 200px;
+  height: 200px;
+  background-color: brown;
+  margin: 10px;
+  text-align: center;
+  font-size: 25px;
+  font-weight: bold;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+.box-two {
+  background-color: aqua;
+}
+#box-one {
+  background-color: chartreuse;
+}
+.modifiedbox {
+  color: chocolate;
+}
+.container {
+  display: flex;
+  gap: 100px;
+}
+/* Ki agar dabbo ke group pr kuch property lagani ho toh upar ke jaise use kro */

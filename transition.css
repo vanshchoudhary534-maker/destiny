@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #e0eafc, #cfdef3);
+  padding: 20px;
+}
+h1 {
+  text-align: center;
+  background: linear-gradient(90deg, #ff6f61, #ff9a8b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.transition-demo {
+  width: 200px;
+  margin: 20px auto;
+  padding: 20px;
+  background: linear-gradient(45deg, #ff6f61, #ff9a8b);
+  color: white;
+  text-align: center;
+  border-radius: 10px;
+  transition: all 1s ease;
+}
+.transition-demo:hover {
+  background: linear-gradient(45deg, #6b48ff, #00ddeb);
+  /* scale mtlb woh size mei kitna bada ho jaega */
+  transform: scale(3);
+  border-radius: 20px;
+}
